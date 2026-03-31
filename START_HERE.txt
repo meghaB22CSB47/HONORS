@@ -1,0 +1,56 @@
+=================================================================
+CRYPTOGRAPHIC LOG SECURITY SYSTEM - QUICK START
+=================================================================
+
+STEP 1: Install Dependencies
+-----------------------------
+Open terminal/PowerShell in this folder and run:
+
+    pip install -r requirements.txt
+
+
+STEP 2: Run the Application
+-----------------------------
+Navigate to backend folder and run:
+
+    cd backend
+    python app.py
+
+
+STEP 3: Open Browser
+-----------------------------
+Open your web browser and go to:
+
+    http://localhost:5000
+
+
+That's it! You should see the dashboard.
+
+=================================================================
+FOLDER STRUCTURE
+=================================================================
+
+cryptographic-log-security-system/
+├── frontend/           (Web interface - 3 HTML pages)
+├── backend/            (Python backend code)
+│   ├── blockchain/     (Blockchain + PoW+PoA consensus)
+│   ├── crypto/         (EdDSA forward-secure keys)
+│   ├── database/       (SQLite persistence)
+│   └── utils/          (Helper functions)
+├── tests/              (Test suites)
+└── scripts/            (Demo scripts)
+
+=================================================================
+TROUBLESHOOTING
+=================================================================
+
+Problem: "No module named 'blockchain'"
+Fix: Make sure you're in the backend/ folder when running
+
+Problem: "No module named 'cryptography'"
+Fix: Run: pip install cryptography
+
+Problem: Port 5000 already in use
+Fix: Change port in backend/app.py (last line)
+
+=================================================================
